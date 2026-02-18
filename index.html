@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>changying · 视频作品</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <nav class="nav">
+      <a href="#hero" class="logo">changying</a>
+      <ul class="nav-links">
+        <li><a href="#about">关于</a></li>
+        <li><a href="#videos">视频作品</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="打开菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="hero-greeting">你好，我是</p>
+        <h1 class="hero-title">changying</h1>
+        <p class="hero-tagline">视频创作者</p>
+        <a href="#videos" class="btn btn-primary">看作品</a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-shape"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title">关于我</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>我是 changying，这里用来存放我的视频作品。欢迎随便看看。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="videos" id="videos">
+      <div class="container">
+        <h2 class="section-title">视频作品</h2>
+        <div class="video-list">
+          <article class="video-card">
+            <div class="video-wrapper">
+              <!-- 本地视频：把 src 换成你的视频文件路径，如 videos/xxx.mp4 -->
+              <video src="" controls poster="" class="video-player"></video>
+              <!-- 或使用 B 站 / 其他平台嵌入：把下面注释去掉，删掉上面的 video 标签 -->
+              <!--
+              <iframe src="https://player.bilibili.com/player.html?bvid=你的BV号" frameborder="0" allowfullscreen></iframe>
+              -->
+            </div>
+            <div class="video-info">
+              <h3>作品标题一</h3>
+              <p>简短介绍或说明。</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-wrapper">
+              <video src="" controls poster="" class="video-player"></video>
+            </div>
+            <div class="video-info">
+              <h3>作品标题二</h3>
+              <p>简短介绍或说明。</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-wrapper">
+              <video src="" controls poster="" class="video-player"></video>
+            </div>
+            <div class="video-info">
+              <h3>作品标题三</h3>
+              <p>简短介绍或说明。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">联系</h2>
+        <p class="contact-intro">欢迎通过以下方式找到我。</p>
+        <div class="contact-links">
+          <a href="mailto:your@email.com" class="contact-link">邮箱</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="contact-link">GitHub</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" class="contact-link">Twitter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 changying · 视频作品站</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
